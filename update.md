@@ -10,7 +10,7 @@ npm run dev
 
 **Expected output:**
 ```
-🌐 Server will run on port 3000
+🌐 Server will run on port    3000
 ✅ Database connection successful
 ✅ Database tables initialized successfully
 🚀 Server running on port 3000
